@@ -5,7 +5,8 @@
 ## 📸 Как это выглядит сейчас
 *Скриншот будет обновляться по мере выхода новых версий.*
 
-<img width="1007" height="736" alt="изображение" src="https://github.com/user-attachments/assets/ad5673b5-802b-4f32-ab85-d4da97761e76" />
+<img width="1009" height="737" alt="изображение" src="https://github.com/user-attachments/assets/78dfecc4-be3a-42e2-b2a1-92544fe6fb9d" />
+
 
 
 ## ✨ Что планируется реализовать 
